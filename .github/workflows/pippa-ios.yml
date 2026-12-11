@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 env:
-  PIPPA_MARKETING_VERSION: "4.0.5"
+  PIPPA_MARKETING_VERSION: "4.0.6"
 
 permissions:
   contents: read
